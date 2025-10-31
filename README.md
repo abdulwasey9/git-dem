@@ -1,4 +1,4 @@
 # git-dem
 tutorial
 <br>
-author - wasey
+author - (wasey)
